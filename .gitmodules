@@ -5,15 +5,15 @@
 [submodule "glmmplanr"]
 	path = glmmplanr
 	url = https://github.com/Ryuya-dot-com/glmmplanr
-	branch = *release
+	branch = v0.1.1
 [submodule "ldfreq"]
 	path = ldfreq
 	url = https://github.com/Ryuya-dot-com/ldfreq
-	branch = *release
+	branch = v1.0.0
 [submodule "mfrmplanr"]
 	path = mfrmplanr
 	url = https://github.com/Ryuya-dot-com/mfrmplanr
-	branch = *release
+	branch = v0.3.0
 [submodule "mfrmr"]
 	path = mfrmr
 	url = https://github.com/Ryuya-dot-com/mfrmr
