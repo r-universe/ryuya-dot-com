@@ -1,7 +1,19 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/ryuya-dot-com/ryuya-dot-com.r-universe.dev
 	branch = HEAD
+[submodule "glmmplanr"]
+	path = glmmplanr
+	url = https://github.com/Ryuya-dot-com/glmmplanr
+	branch = *release
+[submodule "ldfreq"]
+	path = ldfreq
+	url = https://github.com/Ryuya-dot-com/ldfreq
+	branch = *release
+[submodule "mfrmplanr"]
+	path = mfrmplanr
+	url = https://github.com/Ryuya-dot-com/mfrmplanr
+	branch = *release
 [submodule "mfrmr"]
 	path = mfrmr
-	url = https://github.com/ryuya-dot-com/mfrmr
+	url = https://github.com/Ryuya-dot-com/mfrmr

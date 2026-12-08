@@ -1,0 +1,14 @@
+[
+  {
+    "package": "mfrmplanr",
+    "releasetag": true
+  },
+  {
+    "package": "glmmplanr",
+    "releasetag": true
+  },
+  {
+    "package": "ldfreq",
+    "releasetag": true
+  }
+]
