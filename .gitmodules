@@ -5,7 +5,7 @@
 [submodule "glmmplanr"]
 	path = glmmplanr
 	url = https://github.com/Ryuya-dot-com/glmmplanr
-	branch = v0.1.3
+	branch = v0.2.0
 [submodule "ldfreq"]
 	path = ldfreq
 	url = https://github.com/Ryuya-dot-com/ldfreq
